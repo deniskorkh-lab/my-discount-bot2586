@@ -323,7 +323,7 @@ async def handle_settings_callback(update: Update, context: ContextTypes.DEFAULT
 
 def main():
     init_db()
-    app = Application.builder().token(BOT_TOKEN).build()
+    app = Application.builder().token(8748548161:AAHqDXldTZ3KCePXx6DHG5bTPHlm2x7L9i4).build()
     
     app.add_handler(CommandHandler("start", start))
     app.add_handler(CommandHandler("find_deals", find_deals))
